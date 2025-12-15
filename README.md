@@ -1,0 +1,5 @@
+[style.css](https://github.com/user-attachments/files/24163069/style.css)
+![gel-capilar](https://github.com/user-attachments/assets/49a6f87e-4dc2-4ff0-821c-82435bfd1823)[script.js](https://github.com/user-attachments/files/24163072/script.js)
+![pomada-seca](https://github.com/user-attachments/assets/692b177b-a746-446d-9747-62206ddabbc8)
+![pomada-molhada](https://github.com/user-attachments/assets/a728a916-69bd-4e59-82f5-cc80863ab173)
+[index.html](https://github.com/user-attachments/files/24163070/index.html)
