@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Genial Barbearia - Cortes modernos, barba e produtos de qualidade em São Paulo.">
+    <title>Genial Barbearia | Estilo e Tradição</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <i class="fas fa-cut"></i> GENIAL
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#products">Produtos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <a href="#booking" class="btn-cta">Agendar Agora</a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="fade-in">Seu Estilo, <br><span class="text-gold">Nossa Mestra.</span></h1>
+                <p class="fade-in delay-1">Cortes modernos, barbas impecáveis e produtos premium na região de São Judas.
+                </p>
+                <div class="hero-buttons fade-in delay-2">
+                    <a href="#services" class="btn-primary">Ver Serviços</a>
+                    <a href="#contact" class="btn-outline">Localização</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder for a cool barber image if needed, using CSS background for now -->
+            </div>
+        </section>
+
+        <!-- Info Bar -->
+        <div class="info-bar">
+            <div class="info-item">
+                <i class="far fa-clock"></i>
+                <div>
+                    <strong>Terça a Sábado</strong>
+                    <span>08:00 - 19:00</span>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <strong>Rua Berto Conde, 210</strong>
+                    <span>São Judas, São Paulo</span>
+                </div>
+            </div>
+            <div class="info-item">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                    <strong>(11) 96760-5355</strong>
+                    <span>Agende pelo WhatsApp</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title">Nossos <span class="text-gold">Serviços</span></h2>
+                <div class="services-grid">
+                    <!-- Service Card 1 -->
+                    <div class="service-card" onclick="selectService('Corte de Cabelo')">
+                        <div class="service-icon"><i class="fas fa-cut"></i></div>
+                        <div class="service-info">
+                            <h3>Corte de Cabelo</h3>
+                            <p class="service-time"><i class="far fa-clock"></i> 30 minutos</p>
+                        </div>
+                        <div class="service-price">R$ 50,00</div>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="service-card" onclick="selectService('Barba')">
+                        <div class="service-icon"><i class="fas fa-user-tie"></i></div>
+                        <div class="service-info">
+                            <h3>Barba</h3>
+                            <p class="service-time"><i class="far fa-clock"></i> 30 minutos</p>
+                            <!-- Assuming ~30m for consistency -->
+                        </div>
+                        <div class="service-price">R$ 50,00</div>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="service-card featured" onclick="selectService('Cabelo e Barba')">
+                        <div class="tag">Combo Popular</div>
+                        <div class="service-icon"><i class="fas fa-crown"></i></div>
+                        <div class="service-info">
+                            <h3>Cabelo e Barba</h3>
+                            <p class="service-time"><i class="far fa-clock"></i> 1 hora</p>
+                        </div>
+                        <div class="service-price">R$ 80,00</div>
+                        <button class="btn-add"><i class="fas fa-plus"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="section bg-darker">
+            <div class="container">
+                <h2 class="section-title">Produtos do <span class="text-gold">Mestre</span></h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image gel"></div>
+                        <div class="product-details">
+                            <h3>Gel Capilar</h3>
+                            <p>Fixação forte e brilho intenso.</p>
+                            <div class="price-row">
+                                <span class="price">R$ 20,00</span>
+                                <button class="btn-sm" onclick="orderProduct('Gel Capilar')">Pedir</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image pomada-seca"></div>
+                        <div class="product-details">
+                            <h3>Pomada Efeito Seco</h3>
+                            <p>Modelagem natural sem brilho.</p>
+                            <div class="price-row">
+                                <span class="price">R$ 25,00</span>
+                                <button class="btn-sm" onclick="orderProduct('Pomada Efeito Seco')">Pedir</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image pomada-molhada"></div>
+                        <div class="product-details">
+                            <h3>Pomada Efeito Molhado</h3>
+                            <p>Visual clássico com alto brilho.</p>
+                            <div class="price-row">
+                                <span class="price">R$ 25,00</span>
+                                <button class="btn-sm" onclick="orderProduct('Pomada Efeito Molhado')">Pedir</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Booking/Contact Section -->
+        <section id="booking" class="section booking-section">
+            <div class="container">
+                <div class="booking-container">
+                    <div class="booking-form-wrapper">
+                        <h2>Agende seu <span class="text-gold">Horário</span></h2>
+                        <form id="bookingForm" onsubmit="handleBooking(event)">
+                            <div class="form-group">
+                                <label for="name">Seu Nome</label>
+                                <input type="text" id="name" placeholder="Ex: João Silva" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Serviço</label>
+                                <select id="service" required>
+                                    <option value="" disabled selected>Selecione um serviço</option>
+                                    <option value="Corte de Cabelo">Corte de Cabelo - R$ 50</option>
+                                    <option value="Barba">Barba - R$ 50</option>
+                                    <option value="Cabelo e Barba">Combo Completo - R$ 80</option>
+                                </select>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Dia</label>
+                                    <select id="date" required>
+                                        <!-- Populated by JS -->
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="time">Horário</label>
+                                    <select id="time" required>
+                                        <option value="" disabled selected>--:--</option>
+                                        <!-- Populated by JS -->
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-primary full-width">
+                                <i class="fab fa-whatsapp"></i> Confirmar no WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer id="contact" class="footer">
+            <div class="container footer-content">
+                <div class="footer-brand">
+                    <h2>GENIAL</h2>
+                    <p>Barbearia clássica com toque moderno.</p>
+                </div>
+                <div class="footer-info">
+                    <h3>Contato</h3>
+                    <p><i class="fab fa-whatsapp"></i> (11) 96760-5355</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Rua Berto Conde, 210 - São Judas</p>
+                </div>
+                <div class="footer-hours">
+                    <h3>Horários</h3>
+                    <p>Terça a Sábado</p>
+                    <p class="highlight">08:00 - 19:00</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Genial Barbearia. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
